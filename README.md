@@ -1,1 +1,1 @@
-# DocuMind
+# DocuMind — Agentic RAG System
